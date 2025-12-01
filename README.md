@@ -19,25 +19,25 @@ Format:
 - Remaining columns: features (bands, indices, texture, etc.)
 
 
-This script will:
+## This script will: 
 
-Clean data
+- Clean the data
 
-Train:
+- Train:
 
-💡 Random Forest (baseline)
+ 💡 Random Forest (baseline)
 
-💡 LightGBM (base + hyperparameter-tuned)
+ 💡 LightGBM (base + hyperparameter-tuned)
 
-💡 XGBoost (hyperparameter-tuned)
+ 💡 XGBoost (hyperparameter-tuned)
 
-Produce:
+- Produce:
 
-Feature importance plots
+  Feature importance plots
 
-Classification reports
+  Classification reports
 
-Confusion matrices (raw + normalized)
+  Confusion matrices (raw + normalized)
 
 📊 Models Included
 
