@@ -65,5 +65,5 @@ Full confusion matrix evaluation
 
 ```bash
 
-cd greenhouse_detection
+cd sentinel-ml-greenhouse
 python src/train_models.py
