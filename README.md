@@ -1,10 +1,10 @@
-# Sentinel-1/2 Tabular Benchmark – RF vs LightGBM vs XGBoost
+# Sentinel-1/2 Tabular – RF vs LightGBM vs XGBoost
  
 This repository benchmarks three machine-learning models
 (Random Forest, LightGBM, and XGBoost) on satellite-derived tabular features
 (e.g., spectral indices, SAR VV/VH metrics, temporal statistics).
 
-It is based on research conducted during my PhD in Geomatics Engineering, focusing on greenhouse detection using EO features.
+It is based on research conducted during my PhD, focusing on greenhouse detection using EO features.
 
 ## 📁 Data
 
